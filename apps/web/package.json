@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --hostname 0.0.0.0",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node initiate && next dev --hostname 0.0.0.0",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
